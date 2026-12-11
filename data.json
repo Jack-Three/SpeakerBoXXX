@@ -1,11 +1,11 @@
 [
   {
     "name": "Jake",
-    "games": 3,
-    "average": 167.66666666666666,
+    "games": 0,
+    "average": 0,
     "handicap": 25,
-    "strikes": 3.6666666666666665,
-    "spares": 3.3333333333333335
+    "strikes": 0,
+    "spares": 0
   },
   {
     "name": "Noah",
@@ -18,26 +18,26 @@
   {
     "name": "Nick",
     "games": 3,
-    "average": 144.33333333333334,
+    "average": 126.66666666666667,
     "handicap": 44,
-    "strikes": 3.3333333333333335,
-    "spares": 2.6666666666666665
+    "strikes": 0.6666666666666666,
+    "spares": 4
   },
   {
     "name": "Steve",
     "games": 3,
-    "average": 142.66666666666666,
+    "average": 158.66666666666666,
     "handicap": 45,
-    "strikes": 2,
-    "spares": 3
+    "strikes": 3,
+    "spares": 3.3333333333333335
   },
   {
     "name": "Tom",
-    "games": 0,
-    "average": 0,
-    "handicap": 0,
-    "strikes": 0,
-    "spares": 0
+    "games": 3,
+    "average": 132,
+    "handicap": 35,
+    "strikes": 2.6666666666666665,
+    "spares": 2.3333333333333335
   },
   {
     "name": "Trav",
